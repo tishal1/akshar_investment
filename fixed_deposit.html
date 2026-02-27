@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fixed Deposit</title>
+    <link rel="stylesheet" href="fixed_deposit.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Fixed Deposit</span>
+    </div>
+
+    <!-- TOP BLUE SECTION -->
+    <section class="top-section">
+        <div class="container">
+            <div class="left1">
+                <h1>A Safe and Secure Way to Grow Your Savings</h1>
+                <p>
+                    A Fixed Deposit (FD) is one of the most popular and reliable investment options, especially for
+                    those who prefer low-risk and steady returns. When you invest in an FD, you deposit a lump sum
+                    amount with a bank or financial institution for a fixed period, and in return, you earn a guaranteed
+                    interest rate on your investment.
+                </p>
+            </div>
+
+            <div class="right1">
+                <img src="images/image27.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="insurance-section red reverse">
+        <div class="content">
+            <h2>Why Choose Fixed Deposits?</h2>
+            <ul>
+                <li><strong>Guaranteed Returns:</strong>Unlike stocks or mutual funds, FDs offer a fixed interest rate,
+                    ensuring that your money grows steadily without being affected by market fluctuations. You know
+                    exactly how much you’ll earn at the end of the term, making it a safe choice for conservative
+                    investors.</li>
+                <br>
+                <li><strong>Low Risk:</strong>FDs are one of the safest investment options available. Your principal
+                    amount is protected, and you’re assured of getting your money back along with the interest earned.
+                    This makes FDs ideal for risk-averse investors looking to preserve their capital.</li>
+                <br>
+                <li><strong>Flexible Tenure:</strong>You can choose the tenure of your FD, ranging from a few months to
+                    several years, depending on your financial goals. This flexibility allows you to align your
+                    investment with your future needs, such as buying a house, funding education, or planning a
+                    vacation.</li>
+            </ul>
+        </div>
+        <div class="image">
+            <img src="images/image22.png" alt="">
+        </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="insurance-section dark">
+        <div class="content">
+            <h2>How to Get Started with Fixed Deposits</h2>
+            <ul>
+                <li><strong>Choose the Right Bank or Institution:</strong>Look for a bank or financial institution that
+                    offers competitive interest rates and has a strong reputation for reliability. Comparing FD rates
+                    across different institutions can help you maximize your returns.</li>
+                <br>
+                <li><strong>Select the Tenure:</strong>Decide how long you want to keep your money invested. If you’re
+                    looking for short-term goals, a 1-2 year FD might be suitable. For long-term goals, consider a
+                    5-year or longer tenure.</li>
+                <br>
+                <li><strong>Consider the Interest Payout Option:</strong>FDs offer different interest payout
+                    options—monthly, quarterly, or at maturity. If you need regular income, opt for a monthly or
+                    quarterly payout. If you prefer to let your money grow, choose the payout at maturity.</li>
+            </ul>
+        </div>
+        <div class="image">
+            <img src="images/image23.png" alt="">
+        </div>
+    </section>
+
+    <!-- SECOND ROW (Text Left - Image Right) -->
+    <div class="bond-flex-row bond-row-reverse">
+        <div class="bond-img-box">
+            <img src="images/target.png" alt="">
+        </div>
+
+        <div class="bond-text-box">
+            <h3>Why Choose Akshar Investment for Your Fixed Deposit Needs?</h3>
+            <p>
+                At Akshar Investment, we help you make informed decisions about your Fixed Deposits. Our expert advisors
+                will guide you through the process, ensuring you choose the best FD that aligns with your financial
+                goals. With our personalized service and commitment to your financial well-being, you can rest assured
+                that your money is in safe hands.
+            </p>
+        </div>
+    </div>
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

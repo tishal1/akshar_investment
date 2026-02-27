@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Planning</title>
+    <link rel="stylesheet" href="holiday_planning.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <section class="page-section">
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <a href="#">Home</a> / <span>Holiday Planning</span>
+        </div>
+
+        <div class="container1">
+
+            <!-- LEFT CONTENT -->
+            <div class="text-content">
+                <h2>Making Your Dream Vacation a Reality</h2>
+                <p>
+                    Planning a holiday is an exciting process, but it can also be overwhelming if you don’t know where
+                    to start. From choosing a destination to managing your budget and creating an itinerary, there’s a
+                    lot that goes into making your dream vacation a reality. This guide will take you through the
+                    essential steps of holiday planning, ensuring that your next getaway is smooth, enjoyable, and
+                    memorable.
+                </p>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="image-content">
+                <img src="images/holiday_planning.png" alt="Holiday Planning">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="back">
+        <div class="content-row">
+            <div class="image-box">
+                <img src="images/image13.png" alt="Insurance Planning">
+            </div>
+            <div class="text-box">
+                <h2>Why is Holiday Planning Important?</h2>
+                <p>Holiday planning is more than just booking flights and accommodations. It’s about ensuring that every
+                    aspect of your trip is carefully thought out so that you can relax and enjoy your time away. Proper
+                    planning helps you:</p>
+                <ul>
+                    <li><strong>Maximize your experience:</strong>By researching your destination and planning
+                        activities in advance, you can make the most of your time and experience everything your chosen
+                        location has to offer.</li>
+                    <li><strong>Stick to your budget:</strong>Planning allows you to set a realistic budget and avoid
+                        overspending, ensuring that your holiday is stress-free both during and after the trip.</li>
+                    <li><strong>Avoid last-minute stress:</strong>With a clear plan in place, you can avoid the anxiety
+                        of last-minute bookings, unexpected expenses, and other travel hiccups.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="content-row reverse">
+            <div class="image-box">
+                <img src="images/image14.png" alt="Education Planning">
+            </div>
+            <div class="text-box">
+                <h2>Choosing Your Destination</h2>
+                <p>Choosing Your Destination
+                    The first step in holiday planning is selecting the perfect destination. Here’s how to narrow down
+                    your options:</p>
+                <ul>
+                    <li><strong>Consider your interests</strong>Are you looking for a beach getaway, a cultural
+                        experience, an adventure trip, or a relaxing retreat? Your interests will guide your choice of
+                        destination.</li>
+                    <li><strong>Season and weathe</strong>Research the best time to visit your chosen destination.
+                        Consider the climate, local festivals, and tourist seasons to pick the ideal time for your
+                        visit.</li>
+                    <li><strong>Travel restrictions</strong>In today’s world, it’s important to check for any travel
+                        restrictions, visa requirements, and health advisories for your destination.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="grid-container">
+        <div class="grid-item blue-bg">
+            <h2 class="white-header">Setting a Budget</h2>
+            <p>Budgeting is a crucial part of holiday planning. Estimate major costs like flights and accommodation.</p>
+            <ul>
+                <li><strong>Estimate major cost:</strong>Start by calculating the major expenses, such as flights,
+                    accommodations, and transportation. Use travel websites and apps to compare prices and find the best
+                    deals.</li>
+                <li><strong>Plan for daily expenses:</strong>Include daily costs like meals, activities, entrance fees,
+                    and shopping. It’s a good idea to overestimate these expenses to give yourself some wiggle room.
+                </li>
+                <li><strong>Consider currency exchange rates:</strong>If you’re travelling abroad, factor in the
+                    currency exchange rates and additional fees that may apply.</li>
+            </ul>
+        </div>
+        <div class="grid-item green-bg">
+            <h2 class="white-header">Travel Insurance</h2>
+            <p>Travel insurance is an essential part of holiday planning that protects you from unforeseen events like
+                medical emergencies, trip cancellations, or lost luggage:.</p>
+            <ul>
+                <li><strong>Compare policies:</strong>Look for comprehensive travel insurance that covers medical
+                    expenses, trip interruptions, and personal belongings. Compare different policies to find one that
+                    suits your needs.</li>
+                <li><strong>Understand the coverage:</strong>Make sure you understand what’s covered and what’s not. If
+                    you have specific needs, such as coverage for adventure activities, choose a policy that includes
+                    them.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="top-accent"></div>
+
+    <div class="main-container">
+        <div class="text-content">
+            <h1>Plan Today, Travel Tomorrow</h1>
+            <p>
+                Holiday planning might seem like a lot of work, but the rewards are
+                you can ensure that your next vacation is everything you've dreamed
+                of—and to creating unforgettable memories on your next holiday.
+            </p>
+        </div>
+
+        <div class="image-content">
+            <img src="images/image15.png" alt="Travel map and pins">
+        </div>
+    </div>
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

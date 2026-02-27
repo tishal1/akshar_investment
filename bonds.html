@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonds</title>
+    <link rel="stylesheet" href="bonds.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Bonds</span>
+    </div>
+
+    <!-- TOP BLUE SECTION -->
+    <section class="top-section">
+        <div class="container">
+            <div class="left1">
+                <h1>A Safe Path to Steady<br>Returns</h1>
+                <p>
+                    Bonds are a type of investment that allows you to lend money to a government, corporation, or other
+                    entity in exchange for regular interest payments and the return of the principal amount when the
+                    bond matures. They are considered a safer investment compared to stocks, making them an essential
+                    part of a diversified portfolio.
+                </p>
+            </div>
+
+            <div class="right1">
+                <img src="images/image26.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="bond-section">
+
+        <!-- LEFT SIDE -->
+        <div class="left">
+            <h2>Why Invest in Bonds?</h2>
+
+            <p><strong>Steady Income:</strong> Bonds provide regular interest payments, known as coupon payments. This
+                makes them a reliable source of income, especially for retirees or those looking for more predictable
+                returns..</p>
+
+            <p><strong>Lower Risk:</strong> Bonds are generally less risky than stocks. While the return on bonds might
+                be lower, the stability they offer can help protect your investment portfolio from market volatility.
+            </p>
+
+            <p><strong>Preservation of Capital:</strong> When you invest in bonds, your principal (the amount you
+                originally invested) is returned to you at the end of the bond term, known as the maturity date. This
+                makes bonds a safer option for preserving your capital.</p>
+
+            <p><strong>Diversification:</strong> Including bonds in your investment portfolio helps diversify your risk.
+                If the stock market experiences a downturn, bonds can help cushion the impact, as they tend to be less
+                affected by market fluctuations.</p>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="right">
+            <h2>Types of Bonds</h2>
+
+            <p><strong>Government Bonds:</strong> Issued by the government, these bonds are considered very safe.
+                Examples include Treasury bonds in the U.S. and Government of India Bonds. They offer lower returns but
+                come with minimal risk.</p>
+
+            <p><strong>Corporate Bonds:</strong> These are issued by companies to raise capital. They offer higher
+                returns than government bonds but come with slightly higher risk, depending on the company’s
+                creditworthiness.
+            </p>
+
+            <p><strong>Municipal Bonds:</strong> Issued by states, cities, or other local government entities, municipal
+                bonds are often exempt from federal taxes. They are a good option for investors looking for
+                tax-efficient income.</p>
+
+            <p><strong>Savings Bonds:</strong> These are low-risk, government-backed bonds intended for individual
+                investors. They are an excellent option for those looking to save over the long term with guaranteed
+                returns.</p>
+        </div>
+
+    </section>
+
+    <section class="bond-invest-section">
+
+        <!-- FIRST ROW -->
+        <div class="bond-flex-row">
+            <div class="bond-img-box">
+                <img src="images/target.png" alt="">
+            </div>
+
+            <div class="bond-text-box">
+                <h3>How to Get Started with Bond Investing</h3>
+                <p><strong>Assess Your Risk Tolerance:</strong> Determine how much risk you’re comfortable with. Bonds
+                    are generally safer than stocks, but different types of bonds carry varying levels of risk.</p>
+                <p><strong>Choose the Right Bonds:</strong> Consider your financial goals and investment horizon. If
+                    you’re looking for safety, government bonds might be the best choice. If you’re looking for higher
+                    returns and can tolerate more risk, corporate bonds may be suitable.</p>
+                <p><strong>Diversify Your Bond Portfolio:</strong> Just like with stocks, diversifying your bond
+                    investments can help manage risk. Invest in a mix of government, corporate, and municipal bonds to
+                    create a balanced portfolio.</p>
+                <p><strong>Understand the Terms:</strong> Make sure you understand the bond’s terms, including its
+                    maturity date, interest rate, and any potential risks. Knowing these details will help you make
+                    informed decisions.</p>
+            </div>
+        </div>
+
+        <!-- SECOND ROW (Text Left - Image Right) -->
+        <div class="bond-flex-row bond-row-reverse">
+            <div class="bond-img-box">
+                <img src="images/target.png" alt="">
+            </div>
+
+            <div class="bond-text-box">
+                <h3>Why Choose Akshar Investment for Your Bond Investing Needs?</h3>
+                <p>
+                    At Akshar Investment, we offer expert guidance to help you navigate the bond market. Our team of
+                    professionals will help you select the right bonds to match your financial goals and risk tolerance.
+                    With our personalized approach, you can invest with confidence, knowing that your money is working
+                    for you safely and effectively.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

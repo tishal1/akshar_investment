@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Life Insurance</title>
+    <link rel="stylesheet" href="life_insurance.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <!-- FIXED BACKGROUND SECTION -->
+    <section id="life-fixed-section">
+
+        <!-- WHITE ANGLED OVERLAY -->
+        <div id="life-overlay"></div>
+
+        <!-- TEXT CONTENT -->
+        <div id="life-text-content">
+            <span class="life-small-title">Life Insurance</span>
+            <h1 class="life-main-title">Secure Your Family’s Future</h1>
+
+            <p>
+                Life insurance is a contract between you and an insurance company,
+                where the company promises to pay a sum of money to your beneficiaries
+                in the event of your death.
+            </p>
+
+            <p>
+                This ensures that your loved ones are financially protected even when
+                you’re no longer there to support them, providing long-term stability
+                during difficult times.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="life-split-wrapper">
+
+        <!-- LEFT CONTENT -->
+        <div id="life-left-panel">
+            <h2 class="life-heading">Why is Life Insurance Important?</h2>
+            <div class="life-divider"></div>
+
+            <p>
+                <strong>Financial Security for Your Family:</strong>
+                Life insurance ensures that your family has the financial means
+                to maintain their lifestyle, pay off debts, and cover living
+                expenses in your absence.
+            </p>
+
+            <p>
+                <strong>Debt Repayment:</strong>
+                If you have outstanding loans or debts, life insurance can help
+                ensure that your family isn’t burdened with these liabilities.
+            </p>
+
+            <p>
+                <strong>Peace of Mind:</strong>
+                Knowing that your family will be taken care of if something
+                happens to you provides immense peace of mind.
+            </p>
+
+            <p>
+                <strong>Long-Term Savings:</strong>
+                Some life insurance policies also serve as a savings or investment
+                tool, allowing you to accumulate wealth over time.
+            </p>
+
+            <a href="#" class="life-btn">Read More</a>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div id="life-right-panel">
+            <img src="images/image31.png" alt="Life Insurance">
+        </div>
+
+    </section>
+
+    <!--third-->
+
+    <section class="bond-section">
+
+        <!-- ROW 2 (Text Left - Image Right) -->
+        <div class="row-two">
+            <div class="content">
+                <h1>Types of Life Insurance Policies</h1>
+                <ul>
+                    <li><strong>Term Life Insurance:</strong>Provides coverage for a specific period (e.g., 10, 20, or
+                        30 years). It’s an affordable option that pays a death benefit if you pass away during the term.
+                        Ideal for those looking for temporary coverage at a lower cost.</li>
+                    <br>
+                    <li><strong>Whole Life Insurance:</strong>Offers lifelong coverage and includes a savings component,
+                        known as cash value. Premiums are higher, but the policy builds value over time, which can be
+                        borrowed against or withdrawn.</li>
+                    <br>
+                    <li><strong>Endowment Plans:</strong>These combine insurance coverage with savings. They pay a lump
+                        sum amount either on the policyholder's death or after a fixed term, making them ideal for
+                        financial planning and goal-setting.</li>
+                    <br>
+                    <li><strong>Unit-Linked Insurance Plans (ULIPs):</strong>A combination of investment and insurance,
+                        ULIPs allow you to invest in various funds while providing life coverage. The returns depend on
+                        the performance of the investment funds.</li>
+                </ul>
+            </div>
+
+            <div class="image">
+                <img src="images/target.png" alt="">
+            </div>
+        </div>
+
+        <!-- ROW 1 -->
+        <div class="row-one">
+            <div class="image">
+                <img src="images/target.png" alt="">
+            </div>
+
+            <div class="content">
+                <h1>How to Choose the Right Life Insurance Policy</h1>
+                <ul>
+                    <li><strong>Determine Your Needs:</strong>Assess your financial obligations, dependents, and
+                        long-term goals. Consider factors like your income, debts, lifestyle, and the financial needs of
+                        your family.</li>
+                        <br>
+                    <li><strong>Understand the Coverage:</strong>Choose a policy that provides adequate coverage to meet
+                        your family’s future financial needs. Ensure the sum assured is sufficient to cover living
+                        expenses, debts, and other obligations.</li>
+                        <br>
+                    <li><strong>Compare Policies:</strong> Don’t just go for the first policy you find. Compare
+                        different policies based on coverage, premiums, benefits, and the insurer’s reputation.</li>
+                        <br>
+                    <li><strong>Read the Fine Print:</strong>Make sure you understand the policy terms, including
+                        exclusions, waiting periods, and the claim process. It’s important to know what is and isn’t
+                        covered.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ROW 2 (Text Left - Image Right) -->
+        <div class="row-two">
+            <div class="content">
+                <h1>Why Choose Akshar Investment for Your Life Insurance Needs?</h1>
+                <p>At Akshar Investment, we offer personalized life insurance solutions tailored to your specific needs.
+                    Our expert advisors help you choose the right policy, ensuring your family’s financial security.
+                    With our commitment to customer satisfaction and comprehensive coverage options, you can rest
+                    assured that your loved ones are in safe hands.</p>
+            </div>
+
+            <div class="image">
+                <img src="images/target.png" alt="">
+            </div>
+        </div>
+
+    </section>
+
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

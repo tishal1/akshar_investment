@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced SIP Goal Planner</title>
+
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg: #f4f6fa;
+            --card: #ffffff;
+            --muted: #6b7280;
+        }
+
+        
+
+        h2,
+        h3 {
+            margin-top: 0
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            padding-top: 30px;
+        }
+
+        .tab {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            background: #e5e7eb;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .tab.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .card {
+            background: #f9fafb;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        label {
+            font-weight: 600;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input[type=range] {
+            width: 100%;
+        }
+
+        .value {
+            float: right;
+            color: var(--primary);
+        }
+
+        .result {
+            text-align: center;
+        }
+
+        .big {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        canvas {
+            width: 100%;
+            height: 240px;
+            margin-top: 10px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: right;
+        }
+
+        th {
+            background: #eef2ff
+        }
+
+        @media(max-width:800px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header"></div>
+    <div class="container">
+        <!-- <h2>🎯 Advanced SIP Goal Planner</h2> -->
+
+        <div class="tabs">
+            <button class="tab active" onclick="setGoal('retirement',this)">Retirement</button>
+            <button class="tab" onclick="setGoal('education',this)">Education</button>
+            <button class="tab" onclick="setGoal('wedding',this)">Wedding</button>
+            <button class="tab" onclick="setGoal('holiday',this)">Holiday</button>
+        </div>
+
+        <div class="grid">
+
+            <div class="card">
+                <label>Target Amount ₹ <span id="amountVal" class="value"></span></label>
+                <input type="range" id="amount" min="500000" max="10000000" step="50000">
+
+                <label>Time Period (Years) <span id="yearsVal" class="value"></span></label>
+                <input type="range" id="years" min="1" max="35">
+
+                <label>Expected Return % <span id="rateVal" class="value"></span></label>
+                <input type="range" id="rate" min="6" max="15" step="0.5">
+            </div>
+
+            <div class="card result">
+                <p>Required Monthly SIP</p>
+                <div class="big" id="sip">₹0</div>
+
+                <p>Total Investment</p>
+                <strong id="invested">₹0</strong>
+
+                <p>Wealth Gain</p>
+                <strong id="gain">₹0</strong>
+
+                <canvas id="chart"></canvas>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- YEAR TABLE -->
+    <div class="container">
+        <h3>📋 Year-wise SIP Growth</h3>
+        <table id="yearTable">
+            <tr>
+                <th>Year</th>
+                <th>Total Invested (₹)</th>
+                <th>Portfolio Value (₹)</th>
+            </tr>
+        </table>
+    </div>
+
+    <!-- RETIREMENT INCOME -->
+    <div class="container" id="retirementBox" style="display:none">
+        <h3>🧮 Retirement Income Simulator</h3>
+
+        <label>Years After Retirement</label>
+        <input type="range" id="retYears" min="10" max="35" value="25">
+
+        <label>Post-Retirement Return %</label>
+        <input type="range" id="postReturn" min="4" max="8" value="6" step="0.5">
+
+        <h2 id="retIncome">₹0</h2>
+    </div>
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+    <script>
+        let goalType = "retirement";
+        let inflation = 0.06;
+
+        const amount = document.getElementById("amount");
+        const years = document.getElementById("years");
+        const rate = document.getElementById("rate");
+        const ctx = document.getElementById("chart").getContext("2d");
+
+        function setGoal(goal, btn) {
+            goalType = goal;
+            document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+
+            rate.value = goal === "retirement" ? 12 :
+                goal === "education" ? 11 :
+                    goal === "wedding" ? 10 : 8;
+
+            document.getElementById("retirementBox").style.display =
+                goal === "retirement" ? "block" : "none";
+
+            calculate();
+        }
+
+        function calculate() {
+            let target = +amount.value;
+            let yrs = +years.value;
+            let r = +rate.value / 100 / 12;
+            let months = yrs * 12;
+
+            if (goalType !== "holiday") {
+                target *= Math.pow(1 + inflation, yrs);
+            }
+
+            let sip = target * r / (Math.pow(1 + r, months) - 1);
+            let invested = sip * months;
+            let gain = target - invested;
+
+            sip = Math.round(sip);
+
+            document.getElementById("sip").innerText = "₹" + sip;
+            document.getElementById("invested").innerText = "₹" + Math.round(invested);
+            document.getElementById("gain").innerText = "₹" + Math.round(gain);
+
+            amountVal.innerText = amount.value;
+            yearsVal.innerText = years.value;
+            rateVal.innerText = rate.value + "%";
+
+            drawAnimatedChart(invested, target);
+            generateYearTable(sip, rate.value, yrs);
+
+            if (goalType === "retirement") retirementIncome(target);
+        }
+
+        function drawAnimatedChart(inv, total) {
+            ctx.clearRect(0, 0, 300, 240);
+            let max = Math.max(inv, total);
+            let iH = (inv / max) * 180, tH = (total / max) * 180;
+            let p = 0;
+
+            function anim() {
+                ctx.clearRect(0, 0, 300, 240);
+                ctx.fillStyle = "#93c5fd";
+                ctx.fillRect(60, 220 - iH * p, 60, iH * p);
+                ctx.fillStyle = "#2563eb";
+                ctx.fillRect(160, 220 - tH * p, 60, tH * p);
+                ctx.fillStyle = "#000";
+                ctx.fillText("Invested", 60, 235);
+                ctx.fillText("Value", 160, 235);
+                if (p < 1) { p += 0.03; requestAnimationFrame(anim); }
+            }
+            anim();
+        }
+
+        function generateYearTable(sip, rate, yrs) {
+            let table = document.getElementById("yearTable");
+            table.innerHTML = `
+    <tr><th>Year</th><th>Total Invested (₹)</th><th>Portfolio Value (₹)</th></tr>`;
+
+            let r = rate / 100 / 12;
+            let invested = 0, value = 0;
+
+            for (let y = 1; y <= yrs; y++) {
+                for (let m = 1; m <= 12; m++) {
+                    invested += sip;
+                    value = (value + sip) * (1 + r);
+                }
+                table.innerHTML += `
+      <tr><td>${y}</td>
+      <td>${Math.round(invested)}</td>
+      <td>${Math.round(value)}</td></tr>`;
+            }
+        }
+
+        function retirementIncome(corpus) {
+            let yrs = +retYears.value;
+            let r = +postReturn.value / 100 / 12;
+            let months = yrs * 12;
+            let income = corpus * r / (1 - Math.pow(1 + r, -months));
+            document.getElementById("retIncome").innerText = "₹" + Math.round(income);
+        }
+
+        amount.oninput = years.oninput = rate.oninput = calculate;
+        retYears.oninput = postReturn.oninput = () => retirementIncome(
+            document.getElementById("gain").innerText.replace("₹", "")
+        );
+
+        amount.value = 2000000;
+        years.value = 15;
+        rate.value = 12;
+        calculate();
+    </script>
+
+</body>
+
+</html>

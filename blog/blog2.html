@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>How to Invest in MF</title>
+    <link rel="stylesheet" href="blog1.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div id="blog-page-wrapper">
+
+        <!-- LEFT BLOG CONTENT -->
+        <div id="blog-main-content">
+
+            <a href="#">
+                <img src="blog2.png" class="blog-main-image" alt="Blog Image">
+            </a>
+
+            <h1 class="blog-title">How to Invest in MF</h1>
+
+            <div class="blog-meta">
+                <span>📅 June 17,2019</span>
+            </div>
+
+            <p class="blog-text">Temporibus autem quibusdam et aut officiis debitis is aut rerum necessitatibus saepes
+                eveniet ut etes seo voluptates repudiandae sint et molestiae non mes Creating futures through building
+                pres preservation. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod incididunt.
+
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc mattis ligula pellentesque nisi tristique
+                porta. Vestibulum eget nisi est. Vivamus pharetra mattis ornare. Vestibulum ante ipsum primis in
+                faucibus orci luctus et ultrices posuere cubilia Curae; Nunc eget nisl vel nisl pellentesque semper sed
+                quis tellus. Integer euismod consequat ipsum eget congue. Aliquam sit amet ipsum ornare, aliquam arcu
+                eu, eleifend ante. Vestibulum iaculis finibus quam, quis vestibulum ligula blandit ut. Suspendisse sit
+                amet dolor vitae lectus posuere vestibulum. Fusce a est dui.</p>
+
+            <div class="blog-tags">
+                <strong>Tags :</strong> <a href="#">SEO, Marketing, Photography, Commerce Marketing,</a>
+            </div>
+
+            <hr>
+
+            <div class="blog-share">
+                <strong>Share This Post :</strong>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDEBAR -->
+        <aside id="blog-sidebar">
+
+            <!-- CATEGORIES -->
+            <div class="sidebar-box">
+                <h3 class="sidebar-title">Categories</h3>
+                <div class="category-tags">
+                    <a href="#">Commerce Marketing</a>
+                    <a href="#">SEO, Marketing</a>
+                    <a href="#">Financial</a>
+                    <a href="#">Investment</a>
+                    <a href="#">Brand Marketing</a>
+                    <a href="#">Mutual Fund</a>
+                </div>
+            </div>
+
+            <!-- ARCHIVES -->
+            <div class="sidebar-box">
+                <h3 class="sidebar-title">Archives</h3>
+                <ul class="archive-list">
+                    <li><a href="#">July</a></li>
+                    <li><a href="#">June</a></li>
+                </ul>
+            </div>
+
+            <!-- LATEST BLOG -->
+            <div class="sidebar-box">
+                <h3 class="sidebar-title">Latest Blog</h3>
+
+                <div class="latest-post">
+                    <a href="#"><img src="images/blog-thumb1.jpg"></a>
+                    <div>
+                        <a href="#">How to Invest in MF</a>
+                        <span>📅 June 17,2019</span>
+                    </div>
+                </div>
+
+                <div class="latest-post">
+                    <a href="#"><img src="images/blog-thumb2.jpg"></a>
+                    <div>
+                        <a href="#">Not the average freight forwarder</a>
+                        <span>📅 July 21,2018</span>
+                    </div>
+                </div>
+
+                <a href="/blog.html" class="all-blog-btn">All Blog</a>
+            </div>
+
+        </aside>
+
+    </div>
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Health Insurance</title>
+    <link rel="stylesheet" href="health_insurance.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <!-- FIXED BACKGROUND SECTION -->
+    <section id="life-fixed-section">
+
+        <!-- WHITE ANGLED OVERLAY -->
+        <div id="life-overlay"></div>
+
+        <!-- TEXT CONTENT -->
+        <div id="life-text-content">
+            <span class="life-small-title">Health Insurance</span>
+            <h1 class="life-main-title">Protect Your Health, Secure Your Future</h1>
+
+            <p>
+                Health insurance is an essential safeguard that protects you and your family from unexpected medical
+                costs. It ensures that you receive timely and quality healthcare without the worry of financial strain.
+                Whether it’s a routine check-up or a major surgery, health insurance covers a wide range of medical
+                expenses, offering you peace of mind.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="life-split-wrapper">
+
+        <!-- LEFT CONTENT -->
+        <div id="life-left-panel">
+            <h2 class="life-heading">Why Health Insurance is Crucial</h2>
+            <div class="life-divider"></div>
+
+            <p>
+                <strong>Financial Security:</strong>
+                General insurance policies offer compensation for losses, ensuring that you don’t bear the full
+                financial burden in case of accidents, theft, or damage. This security allows you to recover quickly
+                without draining your savings.
+            </p>
+
+            <p>
+                <strong>Peace of Mind:</strong>
+                Knowing that your assets, health, or business are insured against potential risks gives you peace of
+                mind. Whether it’s your home, car, or health, having insurance means you’re prepared for unexpected
+                situations.
+            </p>
+
+            <p>
+                <strong>Legal Compliance::</strong>
+                Certain types of insurance, like vehicle insurance, are legally required. This ensures that you’re not
+                only protected but also compliant with laws and regulations.
+            </p>
+
+            <a href="#" class="life-btn">Read More</a>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div id="life-right-panel">
+            <img src="images/image33.png" alt="Life Insurance">
+        </div>
+
+    </section>
+
+    <!--third-->
+
+    <section class="bond-section">
+
+        <!-- ROW 2 (Text Left - Image Right) -->
+        <div class="row-two">
+            <div class="content">
+                <h1>Types of Health Insurance Plan</h1>
+                <ul>
+                    <li><strong>Health Insurance:</strong>Covers medical expenses, including hospitalization,
+                        treatments, and surgeries. Health insurance ensures that you and your family have access to
+                        quality healthcare without the worry of high costs.</li>
+                    <br>
+                    <li><strong>Motor Insurance:</strong>Protects your vehicle against damages from accidents, theft, or
+                        natural disasters. Motor insurance also covers third-party liabilities, ensuring you’re not
+                        financially liable for damages or injuries caused to others.</li>
+                    <br>
+                    <li><strong>Home Insurance:</strong>Safeguards your home and its contents from risks like fire,
+                        theft, and natural calamities. Home insurance provides compensation for repairs or replacement,
+                        ensuring your home is protected.</li>
+                    <br>
+                    <li><strong>Travel Insurance:</strong>Covers you against risks while traveling, such as trip
+                        cancellations, lost baggage, or medical emergencies abroad. Travel insurance ensures that your
+                        trips are safe and stress-free.</li>
+                </ul>
+            </div>
+
+            <div class="image">
+                <img src="images/target.png" alt="">
+            </div>
+        </div>
+
+        <!-- ROW 1 -->
+        <div class="row-one">
+            <div class="image">
+                <img src="images/target.png" alt="">
+            </div>
+
+            <div class="content">
+                <h1>How to Choose the Right Health Insurance Plan</h1>
+                <ul>
+                    <li><strong>Assess Your Needs:</strong>Identify what assets or risks you need to insure. Consider
+                        factors like the value of your property, health conditions, travel frequency, and business
+                        operations.</li>
+                    <br>
+                    <li><strong>Compare Policies::</strong>Don’t just go for the first policy you find. Compare
+                        different insurance plans based on coverage, premium costs, claim process, and customer reviews.
+                    </li>
+                    <br>
+                    <li><strong>Understand the Coverage:</strong>Ensure that the policy you choose provides
+                        comprehensive coverage for all potential risks. Read the fine print to understand what is
+                        included and excluded.</li>
+                    <br>
+                    <li><strong>Check the Claim Process:</strong>A good insurance policy should have a straightforward
+                        and hassle-free claim process. Research the insurer’s claim settlement ratio and customer
+                        service reputation.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ROW 2 (Text Left - Image Right) -->
+        <div class="row-two">
+            <div class="content">
+                <h1>Why Choose Akshar Investment for Your Health Insurance Needs?</h1>
+                <p>At Akshar Investment, we understand that protecting your assets is crucial. That’s why we offer a
+                    range of general insurance products tailored to meet your specific needs. With expert advice,
+                    personalized service, and a commitment to customer satisfaction, we ensure that you get the best
+                    coverage at the most competitive rates.
+
+                </p>
+            </div>
+
+            <div class="image">
+                <img src="images/target.png" alt="">
+            </div>
+        </div>
+
+    </section>
+
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

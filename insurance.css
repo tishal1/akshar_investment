@@ -1,0 +1,109 @@
+/* BREADCRUMB */
+.breadcrumb {
+  text-align: right;
+  font-size: 14px;
+  margin-bottom: 40px;
+  padding-top: 30px;
+  padding-right: 30px;
+}
+
+.breadcrumb a {
+  color: #000;
+  text-decoration: none;
+}
+
+.breadcrumb span {
+  color: #000;
+}
+
+/*------------------------------------------------------*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN SECTION STYLE */
+.insurance-section {
+    display: flex;
+    align-items: center;
+    height: 420px;
+}
+
+/* Reverse layout (image left) */
+.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Content */
+.content {
+    width: 50%;
+    padding: 80px;
+    color: white;
+}
+
+.content h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid white;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.content h1 {
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.content button {
+    padding: 15px 35px;
+    background: #e5e5e5;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Image */
+.image {
+    width: 67%;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Background Colors */
+.dark {
+    background: black;
+}
+
+.red {
+    background: #b11217;
+}
+
+/* Responsive */
+@media(max-width: 992px){
+    .insurance-section {
+        flex-direction: column;
+    }
+
+    .reverse {
+        flex-direction: column;
+    }
+
+    .content, .image {
+        width: 100%;
+    }
+
+    .content {
+        padding: 40px;
+    }
+}

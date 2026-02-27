@@ -1,0 +1,225 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* NORMAL SCROLL CONTENT */
+.content-block {
+  padding: 120px 60px;
+  text-align: center;
+  background: #ffffff;
+}
+
+/* FIXED BACKGROUND SECTION */
+#life-fixed-section {
+  position: relative;
+  height: 100vh;
+  background-image: url("../images/general insurance.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* ⭐ KEY FIXED EFFECT ⭐ */
+  overflow: hidden;
+}
+
+/* WHITE ANGLED OVERLAY */
+#life-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 55%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  clip-path: polygon(0 0, 90% 0, 75% 100%, 0% 100%);
+  z-index: 1;
+}
+
+/* TEXT CONTENT */
+#life-text-content {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+  padding: 100px 60px;
+}
+
+.life-small-title {
+  color: #9b0000;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.life-main-title {
+  font-size: 36px;
+  margin: 15px 0 25px;
+  color: #222;
+}
+
+#life-text-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  #life-fixed-section {
+    background-attachment: scroll;
+  }
+
+  #life-overlay {
+    width: 100%;
+    clip-path: none;
+  }
+
+  #life-text-content {
+    padding: 80px 30px;
+  }
+}
+
+/*----------------second-----------------------*/
+
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MAIN WRAPPER */
+#life-split-wrapper {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* LEFT PANEL */
+#life-left-panel {
+  width: 50%;
+  background-color: #0b8f8b; /* same teal tone */
+  padding: 70px 60px;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.life-heading {
+  font-size: 34px;
+  color: #b30000;
+  margin-bottom: 10px;
+}
+
+.life-divider {
+  width: 80px;
+  height: 3px;
+  background: #ffffff;
+  margin-bottom: 25px;
+}
+
+#life-left-panel p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+/* BUTTON */
+.life-btn {
+  display: inline-block;
+  margin-top: 25px;
+  background: #ffffff;
+  color: #777;
+  padding: 12px 26px;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+/* RIGHT PANEL */
+#life-right-panel {
+  width: 50%;
+}
+
+#life-right-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  #life-split-wrapper {
+    flex-direction: column;
+  }
+
+  #life-left-panel,
+  #life-right-panel {
+    width: 100%;
+  }
+}
+
+/*----------------------third---------------------------------*/
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+.bond-section {
+    width: 85%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* FIRST ROW */
+.row-one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* SECOND ROW */
+.row-two {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* COMMON */
+.image {
+    width: 35%;
+    text-align: center;
+}
+
+.image img {
+    width: 280px;
+}
+
+.content {
+    width: 60%;
+}
+
+.content h1 {
+    color: #a31212;
+    font-size: 34px;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .row-one,
+    .row-two {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .image, .content {
+        width: 100%;
+    }
+}

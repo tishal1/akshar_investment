@@ -1,0 +1,106 @@
+/* BREADCRUMB */
+.breadcrumb {
+  text-align: right;
+  font-size: 14px;
+  margin-bottom: 40px;
+  padding-right: 60px;
+  padding-top: 30px;
+}
+
+.breadcrumb a {
+  color: #000;
+  text-decoration: none;
+}
+
+.breadcrumb span {
+  color: #000;
+}
+
+/*--------------------first--------------------------*/
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.dream-section {
+    width: 90%;
+    margin: auto;
+    padding: 80px 0;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.dream-box {
+    width: 22%;
+}
+
+/* ICON STYLE */
+.icon {
+    margin-bottom: 30px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.icon img {
+    width: 150px;
+    transition: transform 0.3s ease;
+
+}
+
+/* Hover Zoom Effect */
+.dream-box:hover .icon img {
+    transform: scale(1.1);
+}
+
+/* Floating Animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Heading */
+.dream-box h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.red-text {
+    color: #a31212;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.black-btn {
+    background: #000;
+}
+
+.red-btn {
+    background: #a31212;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .dream-section {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .dream-box {
+        width: 100%;
+    }
+}

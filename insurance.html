@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance</title>
+    <link rel="stylesheet" href="insurance.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Insurance</span>
+    </div>
+
+    <!-- SECTION 1 -->
+    <section class="insurance-section dark">
+        <div class="content">
+            <h2>Health Insurance</h2>
+            <h3>Protect Your Health, Secure Your Future</h3>
+            <p>
+                Health insurance is an essential safeguard that protects you and your family from unexpected medical
+                costs. It ensures that you receive timely and quality healthcare without the worry of financial
+                strain. Whether it’s a routine check-up or a major surgery, health insurance covers a wide range of
+                medical expenses, offering you peace of mind.
+            </p>
+            <a href="health_insurance.html">
+                <button>Read More</button>
+            </a>
+
+        </div>
+        <div class="image">
+            <img src="images/image21.png" alt="">
+        </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="insurance-section red reverse">
+        <div class="content">
+            <h2>General Insurance</h2>
+            <h3>Protect What Matters Most</h3>
+            <p>
+                General insurance provides financial protection against losses that may occur due to unforeseen events
+                like accidents, theft, natural disasters, or damage to property. Unlike life insurance, which covers
+                life, general insurance covers everything else that is important to you, such as your home, vehicle,
+                health, and even your business.
+            </p>
+            <a href="general_insurance.html">
+                <button>Read More</button>
+            </a>
+        </div>
+        <div class="image">
+            <img src="images/image22.png" alt="">
+        </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="insurance-section dark">
+        <div class="content">
+            <h2>Life Insurance</h2>
+            <h3>Secure Your Family’s Future</h3>
+            <p>
+                Life insurance is a contract between you and an insurance company, where the company promises to pay a
+                sum of money to your beneficiaries in the event of your death. This ensures that your loved ones are
+                financially protected even when you’re no longer there to support them. Life insurance is a crucial step
+                in planning for your family’s future, providing them with financial stability during difficult times.
+            </p>
+           <a href="life_insurance.html">
+                <button>Read More</button>
+            </a>
+        </div>
+        <div class="image">
+            <img src="images/image23.png" alt="">
+        </div>
+    </section>
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

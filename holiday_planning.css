@@ -1,0 +1,264 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* PAGE SECTION */
+.page-section {
+  padding: 40px 80px;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+  text-align: right;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.breadcrumb a {
+  color: #000;
+  text-decoration: none;
+}
+
+.breadcrumb span {
+  color: #000;
+}
+
+/* CONTAINER */
+.container1 {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT TEXT */
+.text-content {
+  flex: 1;
+}
+
+.text-content h1 {
+  color: #9b0000;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.text-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* RIGHT IMAGE */
+.image-content {
+  flex: 1;
+}
+
+.image-content img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .breadcrumb {
+    text-align: left;
+  }
+}
+
+/* second */
+/* General Reset */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Flexbox Row System */
+.content-row {
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+    gap: 50px;
+}
+
+.content-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.image-box, .text-box {
+    flex: 1;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 8px; /* Rounded corners as seen in some images */
+}
+
+/* Typography */
+h2 {
+    color: white; /* Dark Red from Image 1 */
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.back{
+    background-color: #03989b;
+}
+
+/* third */
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* 1. FLEXBOX SECTION: Used for Insurance/Education (Side-by-side) */
+.flex-container {
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 50px;
+}
+
+.flex-container.reverse {
+    flex-direction: row-reverse;
+}
+
+.flex-image, .flex-text {
+    flex: 1;
+}
+
+.flex-image img {
+    width: 100%;
+    border-radius: 8px; /* Matching the rounded corners in image_bb66c1 */
+    display: block;
+}
+
+/* Typography for Flex Sections */
+h2.maroon {
+    color: #8B0000; /* Specific Dark Red from screenshots */
+    font-size: 32px;
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* 2. GRID SECTION: Used for Holiday/Budget (Split Screen) */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 450px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.grid-item {
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Specific Background Colors from screenshots */
+.teal-bg { background-color: #008983; color: white; }
+.blue-bg { background-color: #0d3895; color: white; }
+.green-bg { background-color: #119a52; color: white; }
+
+.grid-image {
+    background-size: cover;
+    background-position: center;
+}
+
+/* White text headers with underline like 'Setting a Budget' */
+.white-header {
+    font-size: 36px;
+    margin-top: 0;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+/*---------------------------------------------*/
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+/* Top dual-color accent bar */
+.top-accent {
+    height: 8px;
+    width: 100%;
+    background: linear-gradient(to right, #0d3895 50%, #119a52 50%); /* Blue and Green split */
+}
+
+/* Main content wrapper */
+.main-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%; /* Provides large white space margins */
+    gap: 40px;
+}
+
+/* Text styling */
+.text-content {
+    flex: 1.2;
+}
+
+.text-content h1 {
+    font-size: 38px;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.text-content p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #555;
+    max-width: 500px; /* Keeps text from stretching too wide */
+}
+
+/* Image styling */
+.image-content {
+    flex: 1;
+}
+
+.image-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+}

@@ -1,0 +1,365 @@
+/* BREADCRUMB */
+.breadcrumb {
+  text-align: right;
+  font-size: 14px;
+  margin-bottom: 40px;
+  padding-right: 30px;
+  padding-top: 30px;
+}
+
+.breadcrumb a {
+  color: #000;
+  text-decoration: none;
+}
+
+.breadcrumb span {
+  color: #000;
+}
+
+/*----------------------------------------*/
+/* Base Styles */
+
+
+.container {
+    max-width: 1200px;
+}
+
+/* 1. Top Accent Line (Blue/Green) */
+.top-accent {
+    height: 8px;
+    width: 100%;
+    background: linear-gradient(to right, #0d3895 50%, #119a52 50%); /* Matches Split in Image 10 */
+}
+
+/* 2. Flexbox System (Image & Text Rows) */
+.content-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.image-box, .text-box {
+    flex: 1;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 4px;
+    display: block;
+}
+
+/* 3. Typography Styles */
+.maroon-header {
+    color: #8B0000; /* Specific Dark Red from screenshots */
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* 4. Split Grid System (Travel/Holiday Look) */
+.split-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Exact 50/50 Split */
+    min-height: 450px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.grid-item {
+    padding: 60px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+
+/* Specific Background Colors from screenshots */
+.blue-bg { background-color: #0d3895; color: white; }
+.green-bg { background-color: #119a52; color: white; }
+
+.white-header {
+    font-size: 2.2rem;
+    color: white;
+    border-bottom: 2px solid rgba(255,255,255,0.3); /* Underline seen in image 9 */
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.white-bullets {
+    color: black;
+}
+
+/*----------------------------------------------------------------*/
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* PAGE SECTION */
+.page-section {
+  padding: 40px 80px;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+  text-align: right;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.breadcrumb a {
+  color: #000;
+  text-decoration: none;
+}
+
+.breadcrumb span {
+  color: #000;
+}
+
+/* CONTAINER */
+.container1 {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT TEXT */
+.text-content {
+  flex: 1;
+}
+
+.text-content h1 {
+  color: #9b0000;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.text-content p {
+  font-size: 16px;
+  line-height: 1;
+  margin-bottom: 15px;
+}
+
+/* RIGHT IMAGE */
+.image-content {
+  flex: 1;
+}
+
+.image-content img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .breadcrumb {
+    text-align: left;
+  }
+}
+
+/* Left side image */
+/* BASE RESET */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* MAIN SECTION */
+#rp-section-main {
+  padding: 50px 80px;
+}
+
+/* BREADCRUMB */
+#rp-breadcrumb-wrapper {
+  text-align: right;
+  font-size: 14px;
+  margin-bottom: 45px;
+}
+
+.rp-breadcrumb-link {
+  color: #000;
+  text-decoration: none;
+}
+
+.rp-breadcrumb-separator,
+.rp-breadcrumb-current {
+  color: #444;
+}
+
+/* FLEX LAYOUT */
+#rp-flex-layout {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* IMAGE BOX */
+#rp-image-box {
+  flex: 1;
+}
+
+#rp-main-image {
+  width: 70%;
+  border-radius: 5px;
+  display: block;
+}
+
+/* TEXT BOX */
+#rp-text-box {
+  flex: 1;
+}
+
+#rp-heading-title {
+  font-size: 36px;
+  color: #9b0000;
+  margin-bottom: 20px;
+}
+
+.rp-description-text {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  #rp-flex-layout {
+    flex-direction: column;
+  }
+
+  #rp-breadcrumb-wrapper {
+    text-align: left;
+  }
+}
+
+/* Third line */
+
+.image-content3 {
+  flex: 1;
+}
+
+.image-content3 img {
+  width: 70%;
+  border-radius: 4px;
+  padding-left: 30%;
+  padding-right: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .breadcrumb {
+    text-align: left;
+  }
+}
+
+/* text CSS */
+
+
+h2 {
+    color: #1f3c88;
+    margin-top: 30px;
+}
+
+p {
+    margin: 15px 0;
+    font-family: sans-serif;
+    font-size: 0.95rem;
+}
+
+ul {
+    margin-left: 20px;
+    font-family: sans-serif;
+    font-size: 0.95rem;
+}
+
+li {
+    margin-bottom: 8px;
+    font-family: sans-serif;
+    font-size: 0.95rem;
+}
+
+strong {
+    color: #000;
+}
+
+.type-insurance{
+  padding: 50px 80px;
+  background-color: rgb(218, 212, 212);
+  margin-top: 30px;
+}
+
+/* Fourth image */
+
+/* GLOBAL RESET */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* MAIN LAYOUT */
+#retire-layout-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 60px 80px;
+}
+
+/* LEFT IMAGE */
+#retire-image-area {
+  flex: 1;
+}
+
+#retire-main-image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+/* RIGHT TEXT */
+#retire-text-area {
+  flex: 1;
+}
+
+#retire-title-text {
+  font-size: 34px;
+  color: #9b0000;
+  margin-bottom: 20px;
+}
+
+.retire-paragraph {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  #retire-layout-wrapper {
+    flex-direction: column;
+  }
+}
+

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools</title>
+    <link rel="stylesheet" href="tools.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Tools</span>
+    </div>
+
+    <section class="dream-section">
+
+        <div class="dream-box">
+            <div class="icon">
+                <img src="images/retirement.png" alt="">
+            </div>
+            <h2 class="red-text">Dream Retirement</h2>
+            <a href="calculators.html" class="btn black-btn">Calculate Now</a>
+        </div>
+
+        <div class="dream-box">
+            <div class="icon">
+                <img src="images/education.png" alt="">
+            </div>
+            <h2>Dream Education</h2>
+            <a href="calculators.html" class="btn red-btn">Calculate Now</a>
+        </div>
+
+        <div class="dream-box">
+            <div class="icon">
+                <img src="images/holiday.png" alt="">
+            </div>
+            <h2 class="red-text">Dream Holiday</h2>
+            <a href="calculators.html" class="btn black-btn">Calculate Now</a>
+        </div>
+
+        <div class="dream-box">
+            <div class="icon">
+                <img src="images/wedding.png" alt="">
+            </div>
+            <h2>Grand Wedding</h2>
+            <a href="calculators.html" class="btn red-btn">Calculate Now</a>
+        </div>
+
+    </section>
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

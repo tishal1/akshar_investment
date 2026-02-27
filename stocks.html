@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stocks</title>
+    <link rel="stylesheet" href="stocks.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Mutual Fund</span>
+    </div>
+
+    <!-- TOP BLUE SECTION -->
+    <section class="top-section">
+        <div class="container">
+            <div class="left">
+                <h1>Building Wealth Through<br>Ownership</h1>
+                <p>
+                    Stocks represent ownership in a company. When you buy a stock, you're purchasing a small piece of
+                    that company, known as a share. As a shareholder, you have the potential to benefit from the
+                    company’s growth and success, making stocks a powerful tool for building wealth over time.
+                </p>
+            </div>
+
+            <div class="right">
+                <img src="images/image24.png" alt="">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SECOND SECTION -->
+    <section class="bottom-section">
+        <div class="left green">
+            <div class="content">
+                <h2>Why Invest in Stocks ?</h2>
+                <p><strong>Growth Potential:</strong> Stocks have historically provided higher returns than many other
+                    types of investments, such as bonds or savings accounts. By investing in stocks, you can benefit
+                    from the growth of successful companies, potentially increasing your wealth significantly over the
+                    long term.</p>
+                <p><strong>Ownership and Dividends:</strong> Owning stocks means you own a part of the company. Some
+                    companies pay dividends, which are regular payments made to shareholders from the company's profits.
+                    This provides you with an income stream in addition to any increase in the stock’s value.</p>
+                <p><strong>Diversification:</strong> Stocks allow you to diversify your investment portfolio, spreading
+                    your risk across different industries and sectors. This can help protect your investments against
+                    market volatility and economic downturns.</p>
+            </div>
+        </div>
+
+        <div class="right image-section">
+            <img src="images/image25.png" alt="">
+        </div>
+    </section>
+
+    <section class="blue-section">
+
+        <div class="container">
+
+            <!-- LEFT CONTENT -->
+            <div class="left-content">
+                <h1>How to Get Started with Stock Investing</h1>
+
+                <p><strong>Educate Yourself:</strong> Before diving into stock investing, it's important to understand
+                    the basics. Learn about different types of stocks, how the stock market works, and the factors that
+                    influence stock prices.</p>
+
+                <p><strong>Start Small:</strong> You don’t need a lot of money to start investing in stocks. Begin with
+                    a small amount and gradually increase your investment as you gain more confidence and knowledge.</p>
+
+                <p><strong>Diversify Your Portfolio:</strong> Don’t put all your money into one stock. Invest in a
+                    variety of companies across different sectors to spread your risk and increase your chances of
+                    success.</p>
+
+                <p><strong>Think Long-Term:</strong> Stock investing is not a get-rich-quick scheme. It requires
+                    patience and a long-term perspective. Over time, the value of your investments is likely to grow.
+                </p>
+
+                <p><strong>Monitor Your Investments:</strong> Keep an eye on your stocks and the market, but don’t panic
+                    over short-term changes.</p>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="right-image">
+                <img src="images/stock.jpg" alt="">
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="divider"></div>
+
+        <!-- Bottom Text -->
+        <div class="bottom-content">
+            <h2>Why Choose Akshar Investment for Your Stock Investing Needs?</h2>
+            <p>
+                At Akshar Investment, we provide personalized advice and support to help you navigate the stock market
+                with confidence.
+                Our experts guide you through every step of the process, from selecting the right stocks to building a
+                diversified portfolio.
+            </p>
+        </div>
+
+    </section>
+
+    <div id="footer"></div>
+    <script>
+        fetch('header.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('header').innerHTML = data;
+            });
+        fetch('footer.html')
+            .then((res) => res.text())
+            .then((data) => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>
